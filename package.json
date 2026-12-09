@@ -1,0 +1,53 @@
+{
+  "name": "@widar.com/sdk",
+  "version": "1.0.0",
+  "description": "The widar API from TypeScript and JavaScript: mark files with an invisible watermark and a signed C2PA credential, verify them, and do everything else the console does.",
+  "license": "Apache-2.0",
+  "author": "Bynn Intelligence, Inc.",
+  "homepage": "https://widar.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bynn-Intelligence/widar-node.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Bynn-Intelligence/widar-node/issues",
+    "email": "support@widar.com"
+  },
+  "keywords": [
+    "widar",
+    "watermark",
+    "c2pa",
+    "content credentials",
+    "ai act"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "typecheck": "tsc -p . --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "^22.0.0"
+  }
+}
